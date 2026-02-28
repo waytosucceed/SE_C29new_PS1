@@ -1,0 +1,242 @@
+{
+  "heading": "SE6Perimeter",
+  "topics": [
+    {
+        "heading": "Perimeter",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["One side of the regular pentagon is 12 cm. Find its perimeter."],
+    "options": [
+      { "text": "58 cm" },
+      { "text": "60 cm" },
+      { "text": "62 cm" },
+      { "text": "64 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Find the perimeter of this rectangular park."],
+    "options": [
+      { "text": "0.6 m" },
+      { "text": "6 Km" },
+      { "text": "0.06 Km" },
+      { "text": "0.6 Km" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["A 9.6 meter wide square shaped swimming pool is constructed on one corner inside this rectangular plot of land and the rest is made into a beautiful park. Find the length of boundaries of the park."],
+    "options": [
+      { "text": "70 m" },
+      { "text": "72 m" },
+      { "text": "80 m" },
+      { "text": "82 m" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["In a rectangle, the ratio of length to width is 3:1. If the perimeter is 80 cm, what is the breadth?"],
+    "options": [
+      { "text": "0.10 m" },
+      { "text": "0.15 m" },
+      { "text": "0.2 m" },
+      { "text": "0.3 m" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["The sides of a triangle are given as 30 mm, 40 mm, and 50 mm. What is its perimeter?"],
+    "options": [
+      { "text": "12 cm" },
+      { "text": "120 cm" },
+      { "text": "12 mm" },
+      { "text": "1200 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["A garden is square-shaped with each side 22 m. A wall will be built around it. What will be the length of the wall?"],
+    "options": [
+      { "text": "80 m" },
+      { "text": "88 m" },
+      { "text": "90 m" },
+      { "text": "100 m" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["A school badge is in the shape of a regular pentagon with each side 10 cm. A silver border is to be stitched. What is the total border length?"],
+    "options": [
+      { "text": "40 cm" },
+      { "text": "45 cm" },
+      { "text": "50 cm" },
+      { "text": "55 cm" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["The perimeter of a rectangle is 84 cm. If its length is 26 cm, what is its width?"],
+    "options": [
+      { "text": "12 cm" },
+      { "text": "16 cm" },
+      { "text": "18 cm" },
+      { "text": "20 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["A hexagonal tile has each side 30 cm. A black border is to be painted around the tile. How long will the border be?"],
+    "options": [
+      { "text": "18 m" },
+      { "text": "180 m" },
+      { "text": "1.8 m" },
+      { "text": "0.18 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Work out the measure of the total boundary length of the figure?"],
+    "options": [
+      { "text": "35 cm" },
+      { "text": "45 cm" },
+      { "text": "35.5 cm" },
+      { "text": "48 cm" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["Work out the measure of the total boundary length of the figure?"],
+    "options": [
+      { "text": "32 cm" },
+      { "text": "44 cm" },
+      { "text": "36 cm" },
+      { "text": "48 cm" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["Work out the measure of the total boundary length of the figure?"],
+    "options": [
+      { "text": "22 cm" },
+      { "text": "24 cm" },
+      { "text": "34 cm" },
+      { "text": "38 cm" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["A photo is 20 cm long and 10 cm wide. A border is to be made around it. The cost of framing is $3 per cm. What will be the total cost of framing 5 such photo frames?"],
+    "options": [
+      { "text": "$900" },
+      { "text": "$650" },
+      { "text": "$700" },
+      { "text": "$750" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["A rectangular painting has length 50 cm and width 25 cm. A golden frame is to be placed around it. The cost of framing is $4 per cm. What will be the total cost of framing 3 such paintings?"],
+    "options": [
+      { "text": "$850" },
+      { "text": "$900" },
+      { "text": "$950" },
+      { "text": "$1800" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["What is the total boundary length of the figure?"],
+    "options": [
+      { "text": "0.118 m" },
+      { "text": "1.18 m" },
+      { "text": "11.8 m" },
+      { "text": "118 m" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["What is the total distance around the outside of this shape?"],
+    "options": [
+      { "text": "0.092 cm" },
+      { "text": "0.92 cm" },
+      { "text": "9.20 cm" },
+      { "text": "92.00 cm" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["A triangular cloth piece has sides 60 cm, 80 cm, and 100 cm. A lace is to be stitched all around. What is the length of lace needed?"],
+    "options": [
+      { "text": "2.4 m" },
+      { "text": "24 m" },
+      { "text": "240 m" },
+      { "text": "0.24 m" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["A farmer wants to fence a triangular field with sides measuring 30 m, 40 m, and 50 m. What is the total cost of fencing at $30 per meter?"],
+    "options": [
+      { "text": "$3000" },
+      { "text": "$3600" },
+      { "text": "$3700" },
+      { "text": "$4200" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["The following shape is made of three isosceles triangles, one isosceles trapezium and a rectangle with length 6 cm and width 3.5 cm. What is the total boundary length of this shape?"],
+    "options": [
+      { "text": "46 cm" },
+      { "text": "58 cm" },
+      { "text": "62 cm" },
+      { "text": "92 cm" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["The following shape is made of three isosceles triangles, one isosceles trapezium and a rectangle with length 22 cm and width 12 cm. What is the total boundary length of this shape?"],
+    "options": [
+      { "text": "156 cm" },
+      { "text": "166 cm" },
+      { "text": "176 cm" },
+      { "text": "184 cm" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/9.png"
+  }
+]
+
+
+
+      }
+  ]
+}
